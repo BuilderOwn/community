@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/BuilderOwn/community/discussions
+    about: Ask a question or share an idea with the community.
+  - name: No GitHub account? Use our website form
+    url: https://builderown.com/community/
+    about: Send feedback without signing in to GitHub.
+  - name: Security problem
+    url: https://github.com/BuilderOwn/community/blob/main/SECURITY.md
+    about: Please report security problems privately, not in a public issue.
