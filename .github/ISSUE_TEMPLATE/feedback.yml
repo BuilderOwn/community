@@ -1,0 +1,17 @@
+name: Feedback
+description: Tell us what works, what's clumsy or what you'd change.
+title: "[Feedback]: "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: Plain words are perfect.
+    validations:
+      required: true
+  - type: input
+    id: trade
+    attributes:
+      label: Your trade
+      placeholder: Roofing, gutters, siding...
