@@ -1,0 +1,36 @@
+name: Feature request
+description: Ask for something that would save your team time.
+title: "[Feature]: "
+labels: ["feature request"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks! Tell us how you work today. That helps us more than a finished design.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The job you're doing when you wish BuilderOwn did more. For example, "sending a crew the materials list the morning of an install".
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+      description: In BuilderOwn, another app, paper, a phone call...
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: Your idea of how it could work. Rough is fine.
+  - type: dropdown
+    id: role
+    attributes:
+      label: Who would use it?
+      multiple: true
+      options: [Owner, Office, Sales rep, Door knocker, Crew or sub, Homeowner]
+  - type: input
+    id: trade
+    attributes:
+      label: Your trade
+      placeholder: Roofing, gutters, siding...
